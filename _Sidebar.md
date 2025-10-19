@@ -1,1 +1,2 @@
-side bar
+[[Home]]
+- [[home/test]]
