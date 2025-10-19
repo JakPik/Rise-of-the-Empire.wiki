@@ -1,6 +1,8 @@
 <details>
 <summary>[[Home]]</Summary>
 <ul>
-    <li>(home/test.md)[[home/test]]</li>
+    <li>[test](home/test)</li>
 </ul>
 </details>
+df
+[test](home/test)
