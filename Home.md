@@ -16,3 +16,5 @@ Welcome to the Rise-of-the-Empire wiki!
 ---
 
 :smile:
+
+<span style="color:red">This is red text</span>
