@@ -1,4 +1,6 @@
 <details>
 <summary>[[Home]]</Summary>
-- [[home/test]]
+<ul>
+    <li>[[home/test|test]]</li>
+</ul>
 </details>
