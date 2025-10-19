@@ -7,6 +7,7 @@ Welcome to the Rise-of-the-Empire wiki!
 <img src="https://www.setra.com/hubfs/Sajni/crc_error.jpg" alt="Captain Riven" width="300">
 
 **Bold**
+*test*
 ~~Italic~~
 
 > dkfa
