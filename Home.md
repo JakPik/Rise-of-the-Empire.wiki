@@ -4,7 +4,7 @@ Welcome to the Rise-of-the-Empire wiki!
 >
 > info importanto
 
-<img src="https://www.setra.com/hubfs/Sajni/crc_error.jpg" alt="Captain Riven" width="300">
+<img src="https://github.com/JakPik/Rise-of-the-Empire/blob/main/acuraBack.jpg" alt="Captain Riven" width="300">
 
 **Bold**
 *test*
