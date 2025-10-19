@@ -1,6 +1,6 @@
 <details>
 <summary>[[Home]]</Summary>
 <ul>
-    <li>[test](home/test)</li>
+    <li>[test](home/test.md)</li>
 </ul>
 </details>
