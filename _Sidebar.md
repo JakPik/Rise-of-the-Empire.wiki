@@ -1,8 +1,15 @@
 <details>
 <summary>[[Home]]</Summary>
 <ul>
-    <li>[test](home/test.md)</li>
+    <li>[[World]]</li>
 </ul>
 </details>
 df
-[test](home/test.md)
+
+[[World.md]]
+
+dd
+
+[[Test/World]]
+
+[[Test/World.md]]
